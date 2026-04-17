@@ -12,3 +12,12 @@ const JSX =
     <li></li>
   </ul>
 </div>
+
+//3- Add Comments in JSX
+const JSX = (
+  <div>
+    <h1>This is a block of JSX</h1>
+    <p>Here's a subtitle</p>
+     {/* This is a comment*/}
+  </div>
+);
