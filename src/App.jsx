@@ -48,3 +48,12 @@ const JSX = (
     <hr />
   </div>
 );
+
+//7- Create a Stateless Functional Component
+const MyComponent = () => {
+  return (
+    <div className="customClass">
+      <h1>Hello from React!</h1>
+    </div>
+  );
+};
