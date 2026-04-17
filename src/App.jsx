@@ -1,10 +1,4 @@
-function App() {
-  const JSX = <div>I am a JSX div</div>
+//1-Create a Simple JSX element
+const JSX = <h1>Hello JSX!</h1>;
 
-  return (
-    <>
-    </>
-  )
-}
-
-export default App
+//2
